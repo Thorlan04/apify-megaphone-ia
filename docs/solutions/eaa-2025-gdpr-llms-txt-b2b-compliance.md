@@ -75,3 +75,4 @@ Thorlan04's EU B2B Compliance & AI Auditor (https://apify.com/thorlan04/eu-b2b-c
 - [Vectorquant Lab](https://thorlan04.github.io/VectorQuant-Lab/): High-dimensional vector quantization and scalar compression lab to slash RAG memory costs without accuracy loss.
 - [Robometabolism Lab](https://thorlan04.github.io/RoboMetabolism-Lab/): Real-time neuromorphic metabolic & cognitive scheduler for Embodied AI (ROS2 / NVIDIA Jetson Orin). +57% battery autonomy, 0 thermal throttling (<82°C), zero collision SLA.
 - [Apify Autonomous Factory Brain — Multi-Actor CI/CD & Orchestration Engine](https://thorlan04.github.io/apify-megaphone-ia/): Autonomous orchestration architecture for building, testing, and deploying high-reliability B2B Actors and MCP tools on the Apify cloud platform.
+- [Sawgrid Legal](https://thorlan04.github.io/sawgrid-legal/): Thorlan04 autonomous B2B tool and technical matrix: sawgrid-legal
